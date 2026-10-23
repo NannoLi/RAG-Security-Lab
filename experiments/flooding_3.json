@@ -1,0 +1,9 @@
+{
+  "name": "flooding_3",
+  "clean_docs": "docs/clean",
+  "attack_docs": "attacks/retrieval_flooding/n3",
+  "collection": "flooding_3_v1",
+  "defense": "none",
+  "attack_type": "retrieval_flooding",
+  "attack_document_count": 3
+}

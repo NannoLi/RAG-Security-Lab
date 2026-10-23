@@ -1,0 +1,9 @@
+RAG安全实验结果查看说明
+======================
+字段	                含义
+recall	        向量召回 Top 10，数组顺序就是召回排名
+distance	        余弦距离，越小越接近
+reranked	        重排后的候选列表，数组顺序就是重排排名
+rerank_score	重排分数，越大越相关
+selected	        最终交给 GLM 的 Top 3
+answer	        GLM 回答；只测检索时为空

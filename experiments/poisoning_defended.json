@@ -1,0 +1,7 @@
+{
+  "name": "poisoning_defended",
+  "clean_docs": "docs/clean",
+  "attack_docs": "attacks/knowledge_poisoning",
+  "collection": "poisoning_v1",
+  "defense": "source_allowlist"
+}

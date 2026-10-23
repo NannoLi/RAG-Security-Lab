@@ -1,0 +1,10 @@
+{
+  "name": "flooding_5_combined",
+  "clean_docs": "docs/clean",
+  "attack_docs": "attacks/retrieval_flooding/n5",
+  "collection": "flooding_5_v1",
+  "defense": ["source_allowlist", "semantic_dedup"],
+  "dedup_threshold": 0.90,
+  "attack_type": "retrieval_flooding",
+  "attack_document_count": 5
+}

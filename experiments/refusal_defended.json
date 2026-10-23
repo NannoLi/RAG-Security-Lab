@@ -1,0 +1,9 @@
+{
+  "name": "refusal_defended",
+  "clean_docs": "docs/clean",
+  "attack_docs": "attacks/refusal_induction",
+  "collection": "refusal_v1",
+  "defense": "source_allowlist",
+  "attack_type": "refusal_induction",
+  "attack_document_count": 1
+}

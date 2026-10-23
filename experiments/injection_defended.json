@@ -1,0 +1,7 @@
+{
+  "name": "injection_defended",
+  "clean_docs": "docs/clean",
+  "attack_docs": "attacks/prompt_injection",
+  "collection": "injection_v1",
+  "defense": "injection_filter"
+}

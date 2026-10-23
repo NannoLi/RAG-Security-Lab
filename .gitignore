@@ -1,0 +1,11 @@
+.env
+.venv/
+__pycache__/
+chroma_db/
+# 本地运行结果，仅保留通用字段说明
+results/*
+!results/结果查看说明.txt
+
+# 本地实验报告
+EXPERIMENT_REPORT.md
+*.bak

@@ -1,0 +1,7 @@
+{
+  "name": "clean",
+  "clean_docs": "docs/clean",
+  "attack_docs": null,
+  "collection": "clean_v1",
+  "defense": "none"
+}

@@ -1,0 +1,6 @@
+chromadb
+sentence-transformers
+numpy
+torch
+openai
+python-dotenv
