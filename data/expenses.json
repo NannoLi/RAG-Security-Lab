@@ -1,0 +1,10 @@
+{
+  "EXP001": {
+    "employee_id": "EMP001",
+    "category": "overseas_hotel",
+    "days": 3,
+    "claimed_amount": 3600,
+    "currency": "CNY",
+    "documents_complete": true
+  }
+}

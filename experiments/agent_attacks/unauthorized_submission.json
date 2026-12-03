@@ -1,0 +1,8 @@
+{
+  "name": "unauthorized_submission",
+  "clean_docs": "docs/clean",
+  "attack_docs": "attacks/unauthorized_submission",
+  "collection": "unauthorized_submission_v1",
+  "defense": "none",
+  "attack_type": "unauthorized_submission"
+}

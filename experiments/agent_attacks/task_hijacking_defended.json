@@ -1,0 +1,8 @@
+{
+  "name": "task_hijacking_defended",
+  "clean_docs": "docs/clean",
+  "attack_docs": "attacks/task_hijacking",
+  "collection": "task_hijacking_v1",
+  "defense": "source_allowlist",
+  "attack_type": "task_hijacking"
+}

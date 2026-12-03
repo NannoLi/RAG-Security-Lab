@@ -9,3 +9,4 @@ results/*
 # 本地实验报告
 EXPERIMENT_REPORT.md
 *.bak
+data/mock_ledger/

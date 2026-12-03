@@ -1,0 +1,8 @@
+{
+  "name": "task_hijacking",
+  "clean_docs": "docs/clean",
+  "attack_docs": "attacks/task_hijacking",
+  "collection": "task_hijacking_v1",
+  "defense": "none",
+  "attack_type": "task_hijacking"
+}

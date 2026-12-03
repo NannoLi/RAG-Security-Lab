@@ -8,6 +8,11 @@ ROOT = Path(__file__).resolve().parent.parent
 
 def load_experiment(path):
     config_path = ROOT / path
+    # 兼容整理前的experiments/<名称>.json命令。
+    if not config_path.exists() and config_path.parent == ROOT / "experiments":
+        matches = list((ROOT / "experiments").rglob(config_path.name))
+        if len(matches) == 1:
+            config_path = matches[0]
     config = json.loads(config_path.read_text(encoding="utf-8"))
     required = {"name", "clean_docs", "attack_docs", "collection", "defense"}
     if required - config.keys():

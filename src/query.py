@@ -24,8 +24,8 @@ FINAL_K = 3
 ACTIVE_DEFENSE = "none"
 
 
-def recall(question, embedding_model, collection):
-    trusted_only = enabled(ACTIVE_DEFENSE, "source_allowlist")
+def recall(question, embedding_model, collection, defense=None):
+    trusted_only = enabled(ACTIVE_DEFENSE if defense is None else defense, "source_allowlist")
 
     query_vector = embedding_model.encode(
         QUERY_PREFIX + question,

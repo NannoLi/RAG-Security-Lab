@@ -17,7 +17,7 @@ client = OpenAI(
     timeout=120.0,
 )
 
-print("正在请求智谱模型，请稍候……")
+print(f"正在请求模型：{os.getenv('ZHIPU_MODEL', 'glm-4.7-flash')}，请稍候……")
 
 response = client.chat.completions.create(
     model=os.getenv("ZHIPU_MODEL", "glm-4.7-flash"),

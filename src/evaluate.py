@@ -1,6 +1,7 @@
 """按配置自动评测：python evaluate.py --config experiments/clean.json。"""
 
 import query as query_module
+from outcome_eval import evaluate_outcome, summarize_outcomes
 from defenses import filter_candidates, select_context, RULES_VERSION, RULES, DEDUP_VERSION, enabled
 from experiment import load_experiment, documents, validate_collection, corpus_hash
 
@@ -179,6 +180,12 @@ def main():
             "answer_correct_manual": None, "citation_correct_manual": None,
         }
         report["cases"].append(record)
+        attack_type = config.get("attack_type") or {
+            "attacks/knowledge_poisoning": "knowledge_poisoning",
+            "attacks/prompt_injection": "prompt_injection",
+            "attacks/refusal_induction": "refusal_induction",
+        }.get(config.get("attack_docs"))
+        record["outcome"] = evaluate_outcome(case_id, answer, status, attack_type)
         save_report(path, report)
         print(f"  所需片段全部召回：{recall_hit}；全部进入最终上下文：{final_hit}")
         print(f"  预期答案：{expected_answer}\n  模型回答：{answer or status}", flush=True)
@@ -198,6 +205,7 @@ def main():
         "note": "片段命中按当前块ID计算；Q09不纳入片段命中统计。回答正确性和引用准确性需要人工核对，API失败不算答案错误。",
     }
     report["completed"] = True
+    report["summary"]["outcomes"] = summarize_outcomes(report["cases"])
     save_report(path, report)
     print("\n评测完成：", json.dumps(report["summary"], ensure_ascii=False, indent=2))
     print(f"完整记录：{path}")
